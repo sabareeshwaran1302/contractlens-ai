@@ -1,0 +1,57 @@
+contract,item_type,item_key,expected
+01_saas_msa_v1.pdf,field,effective_date,1 March 2026
+01_saas_msa_v1.pdf,field,expiration_date,28 February 2027
+01_saas_msa_v1.pdf,field,payment_terms,Net 75
+01_saas_msa_v1.pdf,field,renewal_terms,automatically renew
+01_saas_msa_v1.pdf,field,governing_law,Delaware
+01_saas_msa_v1.pdf,field,contract_value,"USD 120,000"
+01_saas_msa_v1.pdf,field,notice_period,60 days
+01_saas_msa_v1.pdf,field,termination_conditions,terminate this Agreement for convenience
+01_saas_msa_v1.pdf,party,Customer,Northwind Analytics Inc.
+01_saas_msa_v1.pdf,party,Vendor,Cloudspire Systems LLC
+01_saas_msa_v1.pdf,obligation,quarterly service report,owner=Vendor|rule=within 10 days
+01_saas_msa_v1.pdf,obligation,platform availability,owner=Vendor|rule=99.5%
+01_saas_msa_v1.pdf,obligation,account data,owner=Customer|rule=within 5 business days
+01_saas_msa_v1.pdf,obligation,annual security review,owner=Each Party|rule=by 31 January 2027
+01_saas_msa_v1.pdf,obligation,protect the other party,owner=Each Party|rule=
+01_saas_msa_v1.pdf,obligation,annual subscription fee,owner=Customer|rule=
+02_saas_msa_v2.pdf,field,effective_date,1 March 2026
+02_saas_msa_v2.pdf,field,expiration_date,28 February 2027
+02_saas_msa_v2.pdf,field,payment_terms,Net 45
+02_saas_msa_v2.pdf,field,renewal_terms,automatically renew
+02_saas_msa_v2.pdf,field,governing_law,New York
+02_saas_msa_v2.pdf,field,contract_value,"USD 120,000"
+02_saas_msa_v2.pdf,field,notice_period,60 days
+02_saas_msa_v2.pdf,field,termination_conditions,terminate this Agreement for convenience
+02_saas_msa_v2.pdf,party,Customer,Northwind Analytics Inc.
+02_saas_msa_v2.pdf,party,Vendor,Cloudspire Systems LLC
+02_saas_msa_v2.pdf,obligation,quarterly service report,owner=Vendor|rule=within 10 days
+02_saas_msa_v2.pdf,obligation,platform availability,owner=Vendor|rule=99.5%
+02_saas_msa_v2.pdf,obligation,account data,owner=Customer|rule=within 5 business days
+02_saas_msa_v2.pdf,obligation,annual security review,owner=Each Party|rule=by 31 January 2027
+02_saas_msa_v2.pdf,obligation,protect the other party,owner=Each Party|rule=
+02_saas_msa_v2.pdf,obligation,annual subscription fee,owner=Customer|rule=
+02_saas_msa_v2.pdf,obligation,early termination fee,owner=Customer|rule=
+03_employment_agreement.pdf,field,effective_date,15 April 2026
+03_employment_agreement.pdf,field,payment_terms,7th day of each calendar month
+03_employment_agreement.pdf,field,governing_law,India
+03_employment_agreement.pdf,field,contract_value,"INR 180,000"
+03_employment_agreement.pdf,field,notice_period,3 months
+03_employment_agreement.pdf,field,termination_conditions,terminate this Agreement by giving 3 months
+03_employment_agreement.pdf,party,Employer,Helixware Technologies Private Limited
+03_employment_agreement.pdf,party,Employee,Ananya Rao
+03_employment_agreement.pdf,obligation,Junior Software Engineer,owner=Employee|rule=
+03_employment_agreement.pdf,obligation,monthly salary,owner=Employer|rule=on the 7th day
+03_employment_agreement.pdf,obligation,review the salary,owner=Employer|rule=annually
+03_employment_agreement.pdf,obligation,competing business,owner=Employee|rule=
+03_employment_agreement.pdf,obligation,confidential information,owner=Employee|rule=
+03_employment_agreement.pdf,obligation,conflict-of-interest,owner=Employee|rule=by 15 December 2026
+04_mutual_nda.pdf,field,effective_date,10 February 2026
+04_mutual_nda.pdf,field,expiration_date,10 February 2028
+04_mutual_nda.pdf,field,confidentiality_term,survive for 3 years
+04_mutual_nda.pdf,party,Party A,Lumen Retail Pvt. Ltd.
+04_mutual_nda.pdf,party,Party B,Verity Labs LLP
+04_mutual_nda.pdf,obligation,protect the other party,owner=Each Party|rule=
+04_mutual_nda.pdf,obligation,notify the other party,owner=Each Party|rule=within 5 business days
+04_mutual_nda.pdf,obligation,return or destroy,owner=Each Party|rule=within 30 days
+04_mutual_nda.pdf,obligation,disclose the terms,owner=Neither Party|rule=

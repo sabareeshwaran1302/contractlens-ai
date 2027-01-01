@@ -1,0 +1,134 @@
+{
+  "generated_at": "2027-01-01T19:43:36.708286Z",
+  "documents": 4,
+  "providers_used": [
+    "deterministic"
+  ],
+  "checks_total": 56,
+  "checks_passed": 56,
+  "check_accuracy": 1.0,
+  "fields": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 25,
+    "predicted": 25,
+    "expected": 25
+  },
+  "parties": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 8,
+    "predicted": 8,
+    "expected": 8
+  },
+  "obligations": {
+    "precision": 0.821,
+    "recall": 1.0,
+    "f1": 0.902,
+    "tp": 23,
+    "predicted": 28,
+    "expected": 23
+  },
+  "claims_total": 61,
+  "claims_verified": 61,
+  "claims_needs_review": 0,
+  "claims_refused": 0,
+  "verified_rate": 1.0,
+  "seconds_per_document": 0.161,
+  "total_seconds": 0.646,
+  "verifier_self_test": {
+    "passed": 5,
+    "total": 5,
+    "cases": [
+      {
+        "case": "Correct quote",
+        "expected": "verified",
+        "got": "verified",
+        "passed": true,
+        "note": "Quote found verbatim on page 1."
+      },
+      {
+        "case": "Light paraphrase",
+        "expected": "needs_review",
+        "got": "needs_review",
+        "passed": true,
+        "note": "Quote is paraphrased, not verbatim (similarity 95%). Downgraded to needs review."
+      },
+      {
+        "case": "Fabricated quote",
+        "expected": "refused",
+        "got": "refused",
+        "passed": true,
+        "note": "Quote not found in the source document. Claim refused and not shown as a fact."
+      },
+      {
+        "case": "Quote claimed on the wrong page",
+        "expected": "needs_review",
+        "got": "needs_review",
+        "passed": true,
+        "note": "Quote text is on page 1, not page 2 as claimed. Page corrected; needs human review."
+      },
+      {
+        "case": "Different whitespace and case",
+        "expected": "verified",
+        "got": "verified",
+        "passed": true,
+        "note": "Quote found verbatim on page 1."
+      }
+    ]
+  },
+  "per_contract": [
+    {
+      "contract": "01_saas_msa_v1.pdf",
+      "title": "Master Services Agreement",
+      "provider": "deterministic",
+      "checks_passed": 16,
+      "checks_total": 16,
+      "seconds": 0.223,
+      "obligations": 8,
+      "risk_flags": 5,
+      "risk_score": 73
+    },
+    {
+      "contract": "02_saas_msa_v2.pdf",
+      "title": "Master Services Agreement",
+      "provider": "deterministic",
+      "checks_passed": 17,
+      "checks_total": 17,
+      "seconds": 0.157,
+      "obligations": 9,
+      "risk_flags": 5,
+      "risk_score": 86
+    },
+    {
+      "contract": "03_employment_agreement.pdf",
+      "title": "Employment Agreement",
+      "provider": "deterministic",
+      "checks_passed": 14,
+      "checks_total": 14,
+      "seconds": 0.116,
+      "obligations": 7,
+      "risk_flags": 4,
+      "risk_score": 54
+    },
+    {
+      "contract": "04_mutual_nda.pdf",
+      "title": "Mutual Non-Disclosure Agreement",
+      "provider": "deterministic",
+      "checks_passed": 9,
+      "checks_total": 9,
+      "seconds": 0.149,
+      "obligations": 4,
+      "risk_flags": 3,
+      "risk_score": 22
+    }
+  ],
+  "failed_checks": [],
+  "limitations": [
+    "The answer key covers 4 synthetic contracts written for this demo. It does not prove accuracy on real contracts.",
+    "In offline mode the deterministic extractor is evaluated. With an API key, the LLM extractor runs instead and numbers will differ.",
+    "The verifier checks quotes against extracted PDF text; scanned PDFs without a text layer are out of scope."
+  ]
+}
