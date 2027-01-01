@@ -52,6 +52,14 @@ python scripts/smoke_test.py
 ## LLM providers (optional)
 Set any of `GROQ_API_KEY`, `GEMINI_API_KEY`, `OPENAI_API_KEY`, or `OLLAMA_BASE_URL` in `backend/.env`. Fallback chain: Groq → Gemini → OpenAI-compatible → Ollama → deterministic offline extractor. No key is required.
 
+## 3-day submission plan
+
+- Day 1 (1 Jan 2027): run the app, record a short clip, post on LinkedIn (tag Product Space).
+- Day 2 (2 Jan 2027): record the 3-minute demo video, upload to Google Drive (public), post on LinkedIn.
+- Day 3 (3 Jan 2027, before 11:59 PM IST): final check, submit GitHub + Drive links, post on LinkedIn.
+
+See SUBMISSION_CHECKLIST.md for the full checklist.
+
 ## Limits
 - Scanned PDFs without a text layer are not supported (OCR out of scope).
 - Only synthetic sample contracts are included. Do not upload real confidential contracts to a public demo.
