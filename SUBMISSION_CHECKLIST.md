@@ -1,9 +1,9 @@
 # Submission checklist (3 days)
 
-## Day 1 — 1 January 2027
-- [ ] Run the app locally and check every page works.
-- [ ] Record 30 seconds of the demo (Dashboard + Upload).
-- [ ] Post on LinkedIn (tag Product Space). Topic: problem + offline verifier.
+## Day 1 — 1 January 2027 (done)
+- [x] Run the app locally and check every page works.
+- [x] Record 30 seconds of the demo (Dashboard + Upload).
+- [x] Post on LinkedIn (tag Product Space). Topic: problem + offline verifier.
 
 ## Day 2 — 2 January 2027
 - [ ] Record the full 3-minute demo video.
