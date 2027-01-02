@@ -111,4 +111,3 @@ function Row({ label, value }) {
     </div>
   )
 }
-EOF

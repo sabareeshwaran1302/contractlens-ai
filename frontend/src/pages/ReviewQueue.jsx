@@ -261,4 +261,3 @@ function Section({ title, icon: Icon, count, children }) {
     </div>
   )
 }
-EOF

@@ -151,4 +151,3 @@ export default function Assistant() {
     </div>
   )
 }
-EOF

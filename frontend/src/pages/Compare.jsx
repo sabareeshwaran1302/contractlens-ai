@@ -189,4 +189,3 @@ function ResultView({ result }) {
     </div>
   )
 }
-EOF

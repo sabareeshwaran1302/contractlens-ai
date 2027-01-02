@@ -191,4 +191,3 @@ function MetricCard({ label, value, sub, tone }) {
     </Card>
   )
 }
-EOF
