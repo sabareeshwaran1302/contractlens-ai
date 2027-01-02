@@ -26,3 +26,9 @@ Thumbs.db
 *.key
 *.pem
 secrets/
+
+# Demo video (large)
+demo-video.*
+
+# Day 1 video
+day1-video.*
